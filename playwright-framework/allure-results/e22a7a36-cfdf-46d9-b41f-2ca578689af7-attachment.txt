@@ -1,0 +1,1 @@
+[ERROR] FAILED: Transaction - negative amount validation

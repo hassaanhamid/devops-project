@@ -1,0 +1,1 @@
+[ERROR] FAILED: Auth - protected page redirects unauthenticated user to signin

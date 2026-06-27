@@ -1,0 +1,11 @@
+[INFO] ==============================
+[INFO] TEST SUITE STARTING (beforeAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → beforeAll executed
+[INFO] STARTING TEST: User session persists across navigation
+[INFO] HOOK ACTIVE → beforeEach for User session persists across navigation
+[INFO] Screenshot saved: ./screenshots/1782210272173-FAILED-User_session_persists_across_navigation.png
+[INFO] ==============================
+[INFO] TEST SUITE FINISHED (afterAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → afterAll executed

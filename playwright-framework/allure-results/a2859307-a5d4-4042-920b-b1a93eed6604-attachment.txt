@@ -1,0 +1,1 @@
+[ERROR] FAILED: Transaction B - balance decreases by the correct amount after payment

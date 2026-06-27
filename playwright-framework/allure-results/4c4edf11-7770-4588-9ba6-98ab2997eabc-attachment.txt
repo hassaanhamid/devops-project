@@ -1,0 +1,11 @@
+[INFO] ==============================
+[INFO] TEST SUITE STARTING (beforeAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → beforeAll executed
+[INFO] STARTING TEST: User can login and logout successfully
+[INFO] HOOK ACTIVE → beforeEach for User can login and logout successfully
+[INFO] Screenshot saved: ./screenshots/1782210269496-FAILED-User_can_login_and_logout_successfully.png
+[INFO] ==============================
+[INFO] TEST SUITE FINISHED (afterAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → afterAll executed

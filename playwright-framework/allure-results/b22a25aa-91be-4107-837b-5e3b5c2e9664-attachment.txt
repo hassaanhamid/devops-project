@@ -1,0 +1,1 @@
+[ERROR] FAILED: Login - credentials with surrounding whitespace are rejected

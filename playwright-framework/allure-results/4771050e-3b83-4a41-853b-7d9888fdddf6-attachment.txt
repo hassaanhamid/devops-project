@@ -1,0 +1,11 @@
+[INFO] ==============================
+[INFO] TEST SUITE STARTING (beforeAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → beforeAll executed
+[INFO] STARTING TEST: Transaction B - searching for a non-existent user returns no results
+[INFO] HOOK ACTIVE → beforeEach for Transaction B - searching for a non-existent user returns no results
+[INFO] Screenshot saved: ./screenshots/1782210274592-FAILED-Transaction_B___searching_for_a_non_existent_user_returns_no_results.png
+[INFO] ==============================
+[INFO] TEST SUITE FINISHED (afterAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → afterAll executed

@@ -1,0 +1,44 @@
+{
+  "validUser": {
+    "firstName": "John",
+    "lastName": "Doe",
+    "username": "JohnDoe1987",
+    "password": "SecurePass123!",
+    "confirmPassword": "SecurePass123!"
+  },
+
+  "invalidUsers": [
+    {
+      "firstName": "Jane",
+      "lastName": "Smith",
+      "username": "",
+      "password": "Pass123!",
+      "confirmPassword": "Pass123!",
+      "description": "Empty username"
+    },
+    {
+      "firstName": "",
+      "lastName": "Williams",
+      "username": "BobWilliams",
+      "password": "Pass123!",
+      "confirmPassword": "Pass123!",
+      "description": "Empty first name"
+    },
+    {
+      "firstName": "Alice",
+      "lastName": "",
+      "username": "AliceA",
+      "password": "Pass123!",
+      "confirmPassword": "Pass123!",
+      "description": "Empty last name"
+    },
+    {
+      "firstName": "Chris",
+      "lastName": "Brown",
+      "username": "ChrisB",
+      "password": "Pass123!",
+      "confirmPassword": "DifferentPass123!",
+      "description": "Password mismatch"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+[INFO] ==============================
+[INFO] TEST SUITE STARTING (beforeAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → beforeAll executed
+[INFO] STARTING TEST: Valid Login - Heath93
+[INFO] HOOK ACTIVE → beforeEach for Valid Login - Heath93
+[INFO] Navigated to login page
+[INFO] Attempting login for Heath93
+[INFO] HOOK ACTIVE → afterEach for Valid Login - Heath93

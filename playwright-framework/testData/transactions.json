@@ -1,0 +1,16 @@
+
+
+{
+  "validTransactions": [
+    {
+      "receiver": "Kristian Bradtke",
+      "amount": 50,
+      "note": "Payment to Kristian"
+    },
+    {
+      "receiver": "Darrel Ortiz",
+      "amount": 25,
+      "note": "Payment to Darrel"
+    }
+  ]
+}

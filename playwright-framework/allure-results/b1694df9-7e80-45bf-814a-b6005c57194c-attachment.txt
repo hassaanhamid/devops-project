@@ -1,0 +1,4 @@
+[INFO] Navigated to login page
+[INFO] Attempting login for Heath93
+[INFO] Dashboard loaded
+[INFO] Dashboard loaded

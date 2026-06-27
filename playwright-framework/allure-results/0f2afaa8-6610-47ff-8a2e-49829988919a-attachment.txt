@@ -1,0 +1,6 @@
+[INFO] STARTING TEST: Login - missing password prevents sign-in
+[INFO] HOOK ACTIVE → beforeEach for Login - missing password prevents sign-in
+[INFO] Navigated to login page
+[INFO] Attempting login for Heath93
+[INFO] Sign-in button disabled (invalid input)
+[INFO] HOOK ACTIVE → afterEach for Login - missing password prevents sign-in

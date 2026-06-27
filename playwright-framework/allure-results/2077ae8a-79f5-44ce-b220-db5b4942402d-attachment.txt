@@ -1,0 +1,1 @@
+[ERROR] FAILED: Logout B - navigation menu disappears and login screen is shown after logout

@@ -1,0 +1,1 @@
+[ERROR] FAILED: Logout B - dashboard data is no longer visible after logout

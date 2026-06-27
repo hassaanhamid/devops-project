@@ -1,0 +1,11 @@
+[INFO] ==============================
+[INFO] TEST SUITE STARTING (beforeAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → beforeAll executed
+[INFO] STARTING TEST: Logout B - direct navigation to a protected route after logout redirects to signin
+[INFO] HOOK ACTIVE → beforeEach for Logout B - direct navigation to a protected route after logout redirects to signin
+[INFO] Screenshot saved: ./screenshots/1782210272189-FAILED-Logout_B___direct_navigation_to_a_protected_route_after_logout_redirects_.png
+[INFO] ==============================
+[INFO] TEST SUITE FINISHED (afterAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → afterAll executed

@@ -1,0 +1,1 @@
+[ERROR] FAILED: Transaction B - user can send two payments back-to-back in the same session

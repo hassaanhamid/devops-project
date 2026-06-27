@@ -1,0 +1,1 @@
+[ERROR] FAILED: User can login and logout successfully

@@ -1,0 +1,1 @@
+[ERROR] FAILED: Transaction - decimal amount support

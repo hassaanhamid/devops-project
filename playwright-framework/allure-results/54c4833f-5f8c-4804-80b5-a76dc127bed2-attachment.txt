@@ -1,0 +1,11 @@
+[INFO] ==============================
+[INFO] TEST SUITE STARTING (beforeAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → beforeAll executed
+[INFO] STARTING TEST: Transaction B - user can send two payments back-to-back in the same session
+[INFO] HOOK ACTIVE → beforeEach for Transaction B - user can send two payments back-to-back in the same session
+[INFO] Screenshot saved: ./screenshots/1782209552776-FAILED-Transaction_B___user_can_send_two_payments_back_to_back_in_the_same_sessi.png
+[INFO] ==============================
+[INFO] TEST SUITE FINISHED (afterAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → afterAll executed

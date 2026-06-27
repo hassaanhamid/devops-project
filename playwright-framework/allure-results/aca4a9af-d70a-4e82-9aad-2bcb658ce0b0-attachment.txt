@@ -1,0 +1,1 @@
+[ERROR] FAILED: Valid Registration - New User

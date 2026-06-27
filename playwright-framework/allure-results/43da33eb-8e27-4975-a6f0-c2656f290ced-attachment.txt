@@ -1,0 +1,11 @@
+[INFO] ==============================
+[INFO] TEST SUITE STARTING (beforeAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → beforeAll executed
+[INFO] STARTING TEST: Transaction - transaction appears in user history ("Mine" tab)
+[INFO] HOOK ACTIVE → beforeEach for Transaction - transaction appears in user history ("Mine" tab)
+[INFO] Screenshot saved: ./screenshots/1782209556323-FAILED-Transaction___transaction_appears_in_user_history___Mine__tab_.png
+[INFO] ==============================
+[INFO] TEST SUITE FINISHED (afterAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → afterAll executed

@@ -1,0 +1,11 @@
+[INFO] ==============================
+[INFO] TEST SUITE STARTING (beforeAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → beforeAll executed
+[INFO] STARTING TEST: Transaction B - user can send payment to a second valid receiver
+[INFO] HOOK ACTIVE → beforeEach for Transaction B - user can send payment to a second valid receiver
+[INFO] Screenshot saved: ./screenshots/1782209547609-FAILED-Transaction_B___user_can_send_payment_to_a_second_valid_receiver.png
+[INFO] ==============================
+[INFO] TEST SUITE FINISHED (afterAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → afterAll executed

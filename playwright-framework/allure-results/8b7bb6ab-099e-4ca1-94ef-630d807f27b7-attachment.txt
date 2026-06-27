@@ -1,0 +1,3 @@
+[INFO] Navigated to registration page
+[INFO] Attempting registration for user: JohnDoe1987_1782302865301
+[INFO] Attempting login for JohnDoe1987_1782302865301

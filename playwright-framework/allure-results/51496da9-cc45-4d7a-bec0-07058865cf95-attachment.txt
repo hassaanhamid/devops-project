@@ -1,0 +1,11 @@
+[INFO] ==============================
+[INFO] TEST SUITE STARTING (beforeAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → beforeAll executed
+[INFO] STARTING TEST: Transaction - negative amount validation
+[INFO] HOOK ACTIVE → beforeEach for Transaction - negative amount validation
+[INFO] Screenshot saved: ./screenshots/1782209552776-FAILED-Transaction___negative_amount_validation.png
+[INFO] ==============================
+[INFO] TEST SUITE FINISHED (afterAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → afterAll executed

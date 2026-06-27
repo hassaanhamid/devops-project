@@ -1,0 +1,11 @@
+[INFO] ==============================
+[INFO] TEST SUITE STARTING (beforeAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → beforeAll executed
+[INFO] STARTING TEST: Invalid Login - case 1
+[INFO] HOOK ACTIVE → beforeEach for Invalid Login - case 1
+[INFO] Screenshot saved: ./screenshots/1782210270832-FAILED-Invalid_Login___case_1.png
+[INFO] ==============================
+[INFO] TEST SUITE FINISHED (afterAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → afterAll executed

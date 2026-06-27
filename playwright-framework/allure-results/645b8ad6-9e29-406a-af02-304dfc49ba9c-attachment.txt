@@ -1,0 +1,11 @@
+[INFO] ==============================
+[INFO] TEST SUITE STARTING (beforeAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → beforeAll executed
+[INFO] STARTING TEST: Logout B - dashboard data is no longer visible after logout
+[INFO] HOOK ACTIVE → beforeEach for Logout B - dashboard data is no longer visible after logout
+[INFO] Screenshot saved: ./screenshots/1782210269523-FAILED-Logout_B___dashboard_data_is_no_longer_visible_after_logout.png
+[INFO] ==============================
+[INFO] TEST SUITE FINISHED (afterAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → afterAll executed

@@ -1,0 +1,11 @@
+[INFO] ==============================
+[INFO] TEST SUITE STARTING (beforeAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → beforeAll executed
+[INFO] STARTING TEST: Dashboard loads and shows user info
+[INFO] HOOK ACTIVE → beforeEach for Dashboard loads and shows user info
+[INFO] Screenshot saved: ./screenshots/1782209544881-FAILED-Dashboard_loads_and_shows_user_info.png
+[INFO] ==============================
+[INFO] TEST SUITE FINISHED (afterAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → afterAll executed

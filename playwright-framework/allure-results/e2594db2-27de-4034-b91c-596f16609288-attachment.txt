@@ -1,0 +1,9 @@
+[INFO] STARTING TEST: Invalid Login - case 1
+[INFO] HOOK ACTIVE → beforeEach for Invalid Login - case 1
+[INFO] Navigated to login page
+[INFO] Attempting login for wrongUser
+[INFO] HOOK ACTIVE → afterEach for Invalid Login - case 1
+[INFO] ==============================
+[INFO] TEST SUITE FINISHED (afterAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → afterAll executed

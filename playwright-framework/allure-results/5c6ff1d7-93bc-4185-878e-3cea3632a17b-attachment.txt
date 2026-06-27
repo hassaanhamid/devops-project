@@ -1,0 +1,11 @@
+[INFO] ==============================
+[INFO] TEST SUITE STARTING (beforeAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → beforeAll executed
+[INFO] STARTING TEST: Transaction - large amount submission
+[INFO] HOOK ACTIVE → beforeEach for Transaction - large amount submission
+[INFO] Screenshot saved: ./screenshots/1782210281575-FAILED-Transaction___large_amount_submission.png
+[INFO] ==============================
+[INFO] TEST SUITE FINISHED (afterAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → afterAll executed

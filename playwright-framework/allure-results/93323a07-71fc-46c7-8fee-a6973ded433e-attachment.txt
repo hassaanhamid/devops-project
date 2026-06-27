@@ -1,0 +1,1 @@
+[ERROR] FAILED: Sidebar drawer opens and closes with the toggle button

@@ -1,0 +1,7 @@
+[INFO] STARTING TEST: Logout B - browser back button after logout does not restore dashboard access
+[INFO] HOOK ACTIVE → beforeEach for Logout B - browser back button after logout does not restore dashboard access
+[INFO] Navigated to login page
+[INFO] Attempting login for Heath93
+[INFO] Dashboard loaded
+[INFO] Logged out
+[INFO] HOOK ACTIVE → afterEach for Logout B - browser back button after logout does not restore dashboard access

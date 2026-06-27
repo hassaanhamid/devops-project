@@ -1,0 +1,1 @@
+[ERROR] FAILED: Navigation B - logged-in user can access My Account page via direct URL

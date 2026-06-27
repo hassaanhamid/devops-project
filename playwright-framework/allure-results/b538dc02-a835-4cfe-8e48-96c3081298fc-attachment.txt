@@ -1,0 +1,2 @@
+[INFO] Navigated to login page
+[INFO] Attempting login for Heath93

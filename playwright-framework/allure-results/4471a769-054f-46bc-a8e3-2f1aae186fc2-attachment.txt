@@ -1,0 +1,1 @@
+[ERROR] FAILED: Transaction - zero amount validation (VALID IN APP)

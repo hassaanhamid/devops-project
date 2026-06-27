@@ -1,0 +1,11 @@
+[INFO] ==============================
+[INFO] TEST SUITE STARTING (beforeAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → beforeAll executed
+[INFO] STARTING TEST: Transaction - cancel transaction flow
+[INFO] HOOK ACTIVE → beforeEach for Transaction - cancel transaction flow
+[INFO] Screenshot saved: ./screenshots/1782210278753-FAILED-Transaction___cancel_transaction_flow.png
+[INFO] ==============================
+[INFO] TEST SUITE FINISHED (afterAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → afterAll executed

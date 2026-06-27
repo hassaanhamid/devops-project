@@ -1,0 +1,8 @@
+[INFO] STARTING TEST: User session persists across navigation
+[INFO] HOOK ACTIVE → beforeEach for User session persists across navigation
+[INFO] Navigated to login page
+[INFO] Attempting login for Heath93
+[INFO] Opened Home
+[INFO] Opened Bank Accounts
+[INFO] Opened Notifications
+[INFO] HOOK ACTIVE → afterEach for User session persists across navigation

@@ -1,0 +1,11 @@
+[INFO] ==============================
+[INFO] TEST SUITE STARTING (beforeAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → beforeAll executed
+[INFO] STARTING TEST: Sidebar drawer opens and closes with the toggle button
+[INFO] HOOK ACTIVE → beforeEach for Sidebar drawer opens and closes with the toggle button
+[INFO] Screenshot saved: ./screenshots/1782209548950-FAILED-Sidebar_drawer_opens_and_closes_with_the_toggle_button.png
+[INFO] ==============================
+[INFO] TEST SUITE FINISHED (afterAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → afterAll executed

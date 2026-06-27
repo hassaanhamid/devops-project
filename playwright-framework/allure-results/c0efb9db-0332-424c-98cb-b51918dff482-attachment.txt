@@ -1,0 +1,11 @@
+[INFO] ==============================
+[INFO] TEST SUITE STARTING (beforeAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → beforeAll executed
+[INFO] STARTING TEST: Navigation B - user can open Notifications page
+[INFO] HOOK ACTIVE → beforeEach for Navigation B - user can open Notifications page
+[INFO] Screenshot saved: ./screenshots/1782210270875-FAILED-Navigation_B___user_can_open_Notifications_page.png
+[INFO] ==============================
+[INFO] TEST SUITE FINISHED (afterAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → afterAll executed

@@ -1,0 +1,9 @@
+[INFO] STARTING TEST: Sidebar drawer opens and closes with the toggle button
+[INFO] HOOK ACTIVE → beforeEach for Sidebar drawer opens and closes with the toggle button
+[INFO] Navigated to login page
+[INFO] Attempting login for Heath93
+[INFO] HOOK ACTIVE → afterEach for Sidebar drawer opens and closes with the toggle button
+[INFO] ==============================
+[INFO] TEST SUITE FINISHED (afterAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → afterAll executed

@@ -1,0 +1,11 @@
+[INFO] ==============================
+[INFO] TEST SUITE STARTING (beforeAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → beforeAll executed
+[INFO] STARTING TEST: Navigation B - logged-in user can access My Account page via direct URL
+[INFO] HOOK ACTIVE → beforeEach for Navigation B - logged-in user can access My Account page via direct URL
+[INFO] Screenshot saved: ./screenshots/1782209548938-FAILED-Navigation_B___logged_in_user_can_access_My_Account_page_via_direct_URL.png
+[INFO] ==============================
+[INFO] TEST SUITE FINISHED (afterAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → afterAll executed

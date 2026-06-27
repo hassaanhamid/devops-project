@@ -1,0 +1,11 @@
+[INFO] ==============================
+[INFO] TEST SUITE STARTING (beforeAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → beforeAll executed
+[INFO] STARTING TEST: Transaction - multiple sequential transactions
+[INFO] HOOK ACTIVE → beforeEach for Transaction - multiple sequential transactions
+[INFO] Screenshot saved: ./screenshots/1782209555628-FAILED-Transaction___multiple_sequential_transactions.png
+[INFO] ==============================
+[INFO] TEST SUITE FINISHED (afterAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → afterAll executed

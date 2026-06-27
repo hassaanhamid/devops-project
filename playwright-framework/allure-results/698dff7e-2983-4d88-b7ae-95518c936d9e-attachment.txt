@@ -1,0 +1,10 @@
+[INFO] STARTING TEST: Account settings phone number update persists after navigation
+[INFO] HOOK ACTIVE → beforeEach for Account settings phone number update persists after navigation
+[INFO] Navigated to login page
+[INFO] Attempting login for Heath93
+[INFO] Opened My Account
+[INFO] Set account phone number to 398-225-9955
+[INFO] Saved account settings
+[INFO] Opened Home
+[INFO] Opened My Account
+[INFO] HOOK ACTIVE → afterEach for Account settings phone number update persists after navigation

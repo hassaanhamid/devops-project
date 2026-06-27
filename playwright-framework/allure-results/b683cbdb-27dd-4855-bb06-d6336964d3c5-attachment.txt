@@ -1,0 +1,11 @@
+[INFO] ==============================
+[INFO] TEST SUITE STARTING (beforeAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → beforeAll executed
+[INFO] STARTING TEST: Login - missing username prevents sign-in
+[INFO] HOOK ACTIVE → beforeEach for Login - missing username prevents sign-in
+[INFO] Screenshot saved: ./screenshots/1782210269493-FAILED-Login___missing_username_prevents_sign_in.png
+[INFO] ==============================
+[INFO] TEST SUITE FINISHED (afterAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → afterAll executed

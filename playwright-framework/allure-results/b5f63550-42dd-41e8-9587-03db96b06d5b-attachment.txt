@@ -1,0 +1,1 @@
+[ERROR] FAILED: Dashboard loads and shows user info

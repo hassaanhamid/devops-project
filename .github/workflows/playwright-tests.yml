@@ -1,0 +1,83 @@
+name: Playwright Docker Tests
+
+on:
+  push:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build app image
+        run: docker build -t crwapp:latest ./cypress-realworld-app-develop
+
+      - name: Build Playwright test image
+        run: docker build -t pyfw ./playwright-framework
+
+      - name: Start app container
+        run: docker run -d --name webapp -p 3000:3000 -p 3001:3001 crwapp:latest
+
+      - name: Wait for app to be ready
+        run: |
+          for i in $(seq 1 30); do
+            if curl -sf http://localhost:3001 > /dev/null; then
+              echo "App is up."
+              exit 0
+            fi
+            echo "Waiting for app... ($i/30)"
+            sleep 2
+          done
+          echo "App did not become ready in time."
+          docker logs webapp
+          exit 1
+
+      - name: Run Playwright tests
+        run: |
+          mkdir -p playwright-framework/test-results
+          mkdir -p playwright-framework/screenshots
+          mkdir -p playwright-framework/playwright-report
+          mkdir -p playwright-framework/allure-results
+          docker run --rm --name PYFW \
+            --network container:webapp \
+            --shm-size=1g \
+            -e BASE_URL=http://localhost:3000 \
+            -v "$(pwd)/playwright-framework/test-results:/usr/src/app/test-results" \
+            -v "$(pwd)/playwright-framework/screenshots:/usr/src/app/screenshots" \
+            -v "$(pwd)/playwright-framework/playwright-report:/usr/src/app/playwright-report" \
+            -v "$(pwd)/playwright-framework/allure-results:/usr/src/app/allure-results" \
+            pyfw
+
+      - name: Stop and remove app container
+        if: always()
+        run: |
+          docker stop webapp || true
+          docker rm webapp || true
+
+      - name: Upload HTML report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-html-report
+          path: playwright-framework/playwright-report
+          retention-days: 14
+
+      - name: Upload test results, traces, and screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-test-results
+          path: |
+            playwright-framework/test-results
+            playwright-framework/screenshots
+          retention-days: 14
+
+      - name: Upload Allure raw results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: allure-results
+          path: playwright-framework/allure-results
+          retention-days: 14

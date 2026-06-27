@@ -1,0 +1,6 @@
+[INFO] STARTING TEST: Logout B - direct navigation to a protected route after logout redirects to signin
+[INFO] HOOK ACTIVE → beforeEach for Logout B - direct navigation to a protected route after logout redirects to signin
+[INFO] Navigated to login page
+[INFO] Attempting login for Heath93
+[INFO] Logged out
+[INFO] HOOK ACTIVE → afterEach for Logout B - direct navigation to a protected route after logout redirects to signin

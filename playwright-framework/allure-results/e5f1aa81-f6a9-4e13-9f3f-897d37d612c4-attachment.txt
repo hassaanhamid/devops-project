@@ -1,0 +1,10 @@
+[INFO] STARTING TEST: Logout B - navigation menu disappears and login screen is shown after logout
+[INFO] HOOK ACTIVE → beforeEach for Logout B - navigation menu disappears and login screen is shown after logout
+[INFO] Navigated to login page
+[INFO] Attempting login for Heath93
+[INFO] Logged out
+[INFO] HOOK ACTIVE → afterEach for Logout B - navigation menu disappears and login screen is shown after logout
+[INFO] ==============================
+[INFO] TEST SUITE FINISHED (afterAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → afterAll executed

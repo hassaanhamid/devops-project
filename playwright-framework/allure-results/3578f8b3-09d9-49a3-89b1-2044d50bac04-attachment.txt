@@ -1,0 +1,11 @@
+[INFO] ==============================
+[INFO] TEST SUITE STARTING (beforeAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → beforeAll executed
+[INFO] STARTING TEST: Transaction - zero amount validation (VALID IN APP)
+[INFO] HOOK ACTIVE → beforeEach for Transaction - zero amount validation (VALID IN APP)
+[INFO] Screenshot saved: ./screenshots/1782210275486-FAILED-Transaction___zero_amount_validation__VALID_IN_APP_.png
+[INFO] ==============================
+[INFO] TEST SUITE FINISHED (afterAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → afterAll executed

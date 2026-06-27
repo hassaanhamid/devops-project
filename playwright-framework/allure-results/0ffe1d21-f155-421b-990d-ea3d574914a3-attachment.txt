@@ -1,0 +1,11 @@
+[INFO] ==============================
+[INFO] TEST SUITE STARTING (beforeAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → beforeAll executed
+[INFO] STARTING TEST: Navigation B - user can switch between Bank Accounts, Notifications, and Home without errors
+[INFO] HOOK ACTIVE → beforeEach for Navigation B - user can switch between Bank Accounts, Notifications, and Home without errors
+[INFO] Screenshot saved: ./screenshots/1782210272197-FAILED-Navigation_B___user_can_switch_between_Bank_Accounts__Notifications__and_.png
+[INFO] ==============================
+[INFO] TEST SUITE FINISHED (afterAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → afterAll executed

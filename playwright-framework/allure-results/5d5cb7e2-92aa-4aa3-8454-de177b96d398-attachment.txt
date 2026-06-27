@@ -1,0 +1,5 @@
+[INFO] STARTING TEST: Login - credentials with surrounding whitespace are rejected
+[INFO] HOOK ACTIVE → beforeEach for Login - credentials with surrounding whitespace are rejected
+[INFO] Navigated to login page
+[INFO] Attempting login for  Heath93 
+[INFO] HOOK ACTIVE → afterEach for Login - credentials with surrounding whitespace are rejected

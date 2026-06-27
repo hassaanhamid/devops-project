@@ -1,0 +1,8 @@
+node_modules
+build
+dist
+coverage
+.git
+cypress/screenshots
+cypress/videos
+npm-debug.log

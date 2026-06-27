@@ -1,0 +1,11 @@
+[INFO] ==============================
+[INFO] TEST SUITE STARTING (beforeAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → beforeAll executed
+[INFO] STARTING TEST: Transaction B - submit button stays disabled when note is left empty
+[INFO] HOOK ACTIVE → beforeEach for Transaction B - submit button stays disabled when note is left empty
+[INFO] Screenshot saved: ./screenshots/1782209551011-FAILED-Transaction_B___submit_button_stays_disabled_when_note_is_left_empty.png
+[INFO] ==============================
+[INFO] TEST SUITE FINISHED (afterAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → afterAll executed

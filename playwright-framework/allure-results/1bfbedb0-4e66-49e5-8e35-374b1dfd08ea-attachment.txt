@@ -1,0 +1,11 @@
+[INFO] ==============================
+[INFO] TEST SUITE STARTING (beforeAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → beforeAll executed
+[INFO] STARTING TEST: Transaction B - balance decreases by the correct amount after payment
+[INFO] HOOK ACTIVE → beforeEach for Transaction B - balance decreases by the correct amount after payment
+[INFO] Screenshot saved: ./screenshots/1782210273561-FAILED-Transaction_B___balance_decreases_by_the_correct_amount_after_payment.png
+[INFO] ==============================
+[INFO] TEST SUITE FINISHED (afterAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → afterAll executed

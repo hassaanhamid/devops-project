@@ -1,0 +1,4 @@
+[INFO] Navigated to login page
+[INFO] Attempting login for Heath93
+[INFO] Opened Home
+[INFO] Opened My Account

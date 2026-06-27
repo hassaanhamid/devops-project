@@ -1,0 +1,11 @@
+[INFO] ==============================
+[INFO] TEST SUITE STARTING (beforeAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → beforeAll executed
+[INFO] STARTING TEST: Valid Login - Heath93
+[INFO] HOOK ACTIVE → beforeEach for Valid Login - Heath93
+[INFO] Screenshot saved: ./screenshots/1782210269494-FAILED-Valid_Login___Heath93.png
+[INFO] ==============================
+[INFO] TEST SUITE FINISHED (afterAll)
+[INFO] ==============================
+[INFO] HOOK ACTIVE → afterAll executed

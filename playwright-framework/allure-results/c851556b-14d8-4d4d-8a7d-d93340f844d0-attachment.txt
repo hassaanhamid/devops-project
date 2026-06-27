@@ -1,0 +1,1 @@
+[ERROR] FAILED: Transaction - transaction appears in user history ("Mine" tab)

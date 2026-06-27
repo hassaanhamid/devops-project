@@ -1,0 +1,1 @@
+[ERROR] FAILED: Transaction B - submit button stays disabled when note is left empty

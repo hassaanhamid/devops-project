@@ -1,0 +1,1 @@
+[ERROR] FAILED: Logout B - direct navigation to a protected route after logout redirects to signin
